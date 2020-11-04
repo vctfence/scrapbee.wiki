@@ -1,5 +1,3 @@
-Welcome to the scrapbee wiki!
-
 You can clone or download the code, 
 then load the code in about:debugging#/runtime/this-firefox.
 
