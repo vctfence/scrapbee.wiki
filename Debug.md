@@ -3,7 +3,7 @@ then load the code in about:debugging#/runtime/this-firefox.
 
 Click on "Load Temporary Add-on", and choose any of the source code files cloned/downloaded.
 
-Then you can try the add-on as temporarily.
+Then you can try the add-on from code temporarily.
 
 Also, by click on the button "inspect", you can find more debug info for reference.
 
