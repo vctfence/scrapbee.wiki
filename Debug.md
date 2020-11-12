@@ -1,5 +1,5 @@
 Please clone or download the code, 
-then load the code in [about:debugging#/runtime/this-firefox](about:debugging#/runtime/this-firefox).
+then load the code in **about:debugging#/runtime/this-firefox** (input in address bar).
 
 **No need to uninstall regular version**, the temporarily loaded addon will just override the current version temporarily, the only problem is that the configuration maybe lost sometimes, so **export configuration as a backup**.
 
