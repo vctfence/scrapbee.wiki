@@ -15,4 +15,4 @@ Try the temporarily loaded addon just like regular version with new features, no
 
 Usually, you need not reinstall backend program, except new version needed.
 
-Just remove temporary addon or restart firefox whenever when you want to back.
+Just remove temporary addon or restart firefox whenever you want to back.
