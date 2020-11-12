@@ -10,3 +10,9 @@ Also, by click on the button "inspect", you can find more debug info for referen
 Note: please backup(export) your configuration, sometimes the configuration will be reset while loading addon from code.
 
 ![](https://user-images.githubusercontent.com/47622351/89142911-48885300-d538-11ea-86c1-0f1866bc7d5b.png)
+
+Try the temporarily loaded addon just like regular version with new features, no other difference. Just keep in mind it's testing version. Test it with testing data or data already backed up.
+
+Usually, you need not reinstall backend program, except new version needed.
+
+Just remove temporary addon or restart firefox whenever when you want to back.
